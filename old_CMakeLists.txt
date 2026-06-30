@@ -1,0 +1,16 @@
+cmake_minimum_required(VERSION 3.20)
+project(NatskaSpscEngine CXX)
+
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+# Crucial ULL compilation flags:
+# -O3: Aggressive loop unrolling and optimization
+# -march=native: Utilizes full hardware instruction set (AVX-512, BMI2 etc. depending on your box)
+# -mprefer-vector-width=256: Prevents excessive clock down-throttling from AVX-512 transitions
+add_compile_options(-O3 -march=native -mtune=native -Wall -Wextra -Werror -mprefer-vector-width=256)
+
+include_directories(include)
+
+add_executable(natska_engine src/main.cpp)
+target_link_libraries(natska_engine PRIVATE pthread)

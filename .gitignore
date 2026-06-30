@@ -1,0 +1,41 @@
+# ==============================================================================
+# NATSKA ENGINE - SYSTEM & BUILD ARTIFACT EXCLUSIONS
+# ==============================================================================
+
+# Compiled Binaries & Core Executables
+blind-date-sync
+natska_engine
+a.out
+
+# Object & Dependency Files
+*.o
+*.d
+src/*.o
+src/*.d
+
+# Verification Assembly Dumps (Generated via 'make asm')
+*.asm
+
+# CMake Build Directory & Workspace Engine Caches
+build/
+CMakeCache.txt
+CMakeFiles/
+CMakeConfigureLog.yaml
+Makefile2
+cmake_install.cmake
+install_manifest.txt
+
+# Editor & IDE Specific Configuration Directories (VS Code / Clion)
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Local System Profiles & Diagnostic Dumps
+*.log
+core
+vgcore.*
+.DS_Store
