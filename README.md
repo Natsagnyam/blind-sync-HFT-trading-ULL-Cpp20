@@ -25,6 +25,10 @@ This repository tracks the behavioral profiles of modern systems languages execu
 ![htop_blind_CPP](Docs/JPEG/htop_blind_CPP.png)
 
 
+![Language_Comparison_Matrix](Docs/JPEG/Language_Comparison_Matrix.png)
+
+
+
 ## Technical Specifications & Architectural Tenets
 
 The engine achieves deterministic execution loops by enforcing five strict laws of software-to-silicon alignment:
